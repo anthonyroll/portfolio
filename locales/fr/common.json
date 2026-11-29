@@ -69,8 +69,8 @@
         "events": [
             {
                 "name": "VivaTech 2026",
-                "photo": "/events/vivatech-quantum-system-two.webp",
-                "photoAlt": "Gros plan sur les câbles dorés et les étages métalliques de l’IBM Quantum System Two.",
+                "photo": "/events/vivatech-quantum-system-two-stand.webp",
+                "photoAlt": "L’IBM Quantum System Two exposé à VivaTech, avec ses câbles dorés suspendus au-dessus du socle.",
                 "date": "juin 2026",
                 "place": "Paris",
                 "role": "Participant",
