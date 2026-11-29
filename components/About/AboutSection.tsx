@@ -66,6 +66,7 @@ export default function AboutSection({ locale }: { locale: Locale }) {
             <Reveal className="max-w-[68ch]"><SkillsGrid locale={locale} title={about.skillsTitle} /></Reveal>
             <section aria-labelledby="beyond-tech" className="mt-8 md:mt-12">
                 <h3 id="beyond-tech" className="text-lg font-semibold">{about.beyondTechTitle}</h3>
+                <p className="mt-2 max-w-[60ch] text-muted-foreground">{about.beyondTechDescription}</p>
                 <ul role="list" className="flex flex-wrap gap-x-5">
                     {interestLinks.map(({ name, url }) => (
                         <li key={url}>
