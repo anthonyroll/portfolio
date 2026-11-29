@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
-import { m } from "motion/react";
+import * as m from "motion/react-m";
 import { useLayoutEffect, useRef, useState } from "react";
 
 import { localeCookieName, replaceLocaleInPathname, type Locale } from "@/lib/i18n/config";

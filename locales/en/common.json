@@ -1,12 +1,12 @@
 {
     "metadata": {
         "title": "Anthony Rolland | Apprentice back-end software engineer",
-        "description": "I’m an apprentice back-end software engineer who works with coding agents. I’m looking for a software engineering internship abroad from May 2027.",
+        "description": "I’m an apprentice back-end software engineer at SNCF Connect & Tech, where I build Spring Boot APIs. I’m looking for a software engineering internship abroad from May 2027.",
         "siteName": "Anthony Rolland Portfolio",
         "ogImageAlt": "Preview of Anthony Rolland’s website",
         "jobTitle": "Apprentice back-end software engineer",
-        "personDescription": "Anthony Rolland studies computer science and cybersecurity at INSA Hauts-de-France. He uses GitHub Copilot for back-end development during his apprenticeship and Codex on personal projects.",
-        "websiteDescription": "The background and projects of Anthony Rolland, an apprentice back-end software engineer."
+        "personDescription": "Anthony Rolland studies computer science and cybersecurity at INSA Hauts-de-France. As an apprentice at SNCF Connect & Tech, he builds Spring Boot APIs with GitHub Copilot and uses Codex on personal projects.",
+        "websiteDescription": "The work and projects of Anthony Rolland, an apprentice back-end software engineer at SNCF Connect & Tech."
     },
     "nav": {
         "home": "Home",
@@ -26,8 +26,8 @@
         "system": "System"
     },
     "home": {
-        "headline": "I’m an apprentice software engineer focused on back-end development.",
-        "agenticDevelopment": "I work with coding agents every day. I start with a spec and guide each task with skills and focused prompts.",
+        "headline": "I build Spring Boot APIs at SNCF Connect & Tech as an apprentice back-end software engineer.",
+        "agenticDevelopment": "I code with agents every day. I start with a spec, then give them the context they need through skills and focused prompts.",
         "internshipCallout": "I’m looking for a software engineering internship abroad starting in May 2027.",
         "portraitAlt": "Portrait of Anthony Rolland",
         "featuredTitle": "A few projects",
@@ -40,11 +40,11 @@
     },
     "about": {
         "title": "About",
-        "description": "I study computer science and cybersecurity at INSA Hauts-de-France. In my apprenticeship, I use GitHub Copilot for back-end development.",
-        "introduction": "At SNCF Connect & Tech, I build and maintain Spring Boot APIs using agentic development. Outside work, I’m building an API that answers questions about documents with Spring AI and pgvector.",
+        "description": "I study computer science and cybersecurity at INSA Hauts-de-France. As an apprentice at SNCF Connect & Tech, I use GitHub Copilot for back-end development.",
+        "introduction": "At SNCF Connect & Tech, I build and maintain the Spring Boot APIs that manage data about train stations and their equipment. Outside work, I’m building an API that lets me ask questions about documents using Spring AI and pgvector.",
         "workflowTitle": "How I work with AI",
         "workflow": "I use GitHub Copilot at work and Codex on my personal projects. I follow spec-driven development (SDD), starting with the expected behavior and acceptance criteria before writing code.",
-        "workflowReview": "I use reusable skills for recurring tasks and focused prompts to give the agent the context it needs. That helps me save tokens and get to a useful answer in fewer turns. I review the code and check it against the spec.",
+        "workflowReview": "When a task comes up often, I keep its instructions in a skill. In the prompt, I tell the agent what’s different this time. That saves tokens and cuts down on back-and-forth. I then review the code against the criteria in the spec.",
         "experienceTitle": "My timeline",
         "experience": [
             {
@@ -98,12 +98,12 @@
             "inProgress": "In progress"
         },
         "descriptions": {
-            "rag": "This Spring Boot REST API answers questions about documents using RAG. PostgreSQL and pgvector store the vectors. Ollama generates answers locally.",
+            "rag": "This Spring Boot REST API finds relevant passages in PostgreSQL with pgvector. A local Ollama model uses them to answer questions about the documents.",
             "picitApi": "PicIt is a social network. Its REST API uses Java, Spring Boot, MongoDB, and Neo4j.",
             "picitFront": "The PicIt social network’s web interface runs on Next.js. It uses TypeScript and Tailwind CSS.",
-            "fcrypt": "FCrypt encrypts text, image, audio, and video files from the command line. It’s written in Java with Spring Shell.",
+            "fcrypt": "FCrypt encrypts text, image, audio, or video files from the command line. It’s written in Java with Spring Shell.",
             "clearLinks": "These smart contracts handle donations, voting, and creator support on Sepolia, an Ethereum testnet.",
-            "rythmopolis": "Rythmopolis is a music events project. Its website uses Angular and Tailwind CSS."
+            "rythmopolis": "Rythmopolis is a website about music events, built with Angular and Tailwind CSS."
         },
         "encryptionTag": "Encryption",
         "sourceLabel": "View the code for {project} on GitHub",
@@ -111,7 +111,7 @@
     },
     "contact": {
         "title": "Contact",
-        "description": "You can reach me by email or through the form. I’m also on LinkedIn and GitHub.",
+        "description": "You can reach me through the form or by email. I’m also on LinkedIn and GitHub.",
         "formTitle": "Write to me",
         "success": "Your message was sent. Thanks for writing.",
         "loading": "Sending…",
@@ -125,7 +125,7 @@
         },
         "validation": {
             "name": "Use at least 2 characters for your name.",
-            "email": "Check that your email address is valid.",
+            "email": "Enter a valid email address.",
             "subject": "Add a subject of at least 2 characters.",
             "message": "Write a message of at least 10 characters."
         },

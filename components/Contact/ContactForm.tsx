@@ -6,6 +6,7 @@ import { zodResolver } from "@hookform/resolvers/zod";
 import { useForm } from "react-hook-form";
 import { z } from "zod/mini";
 
+import { Press } from "@/components/Route/Reveal";
 import { Button } from "@/components/ui/button";
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage, useFormField } from "@/components/ui/form";
 import { Input } from "@/components/ui/input";
@@ -66,7 +67,7 @@ export default function ContactForm({ dictionary }: { dictionary: ContactDiction
                 aria-busy={isSubmitting}
                 aria-describedby="contact-required"
                 onSubmit={isSubmitting ? (event) => event.preventDefault() : form.handleSubmit(onSubmit, () => setFeedback(null))}
-                className="space-y-4"
+                className="space-y-3 sm:space-y-4"
             >
                 <div className="grid gap-4 sm:grid-cols-2">
                     <FormField
@@ -126,12 +127,15 @@ export default function ContactForm({ dictionary }: { dictionary: ContactDiction
                         </FormItem>
                     )}
                 />
-                <Button type="submit" aria-disabled={isSubmitting} className="h-11 shadow-none aria-disabled:opacity-70">
-                    {dictionary.submit}
-                </Button>
+                <Press>
+                    <Button type="submit" aria-disabled={isSubmitting} className="h-11 min-w-28 shadow-none aria-disabled:opacity-70">
+                        {isSubmitting ? dictionary.loading : dictionary.submit}
+                    </Button>
+                </Press>
             </form>
             <p
                 role="status"
+                aria-atomic="true"
                 className={cn("mt-3 min-h-6 text-sm", feedback === "error" ? "text-destructive" : "text-muted-foreground")}
             >
                 {isSubmitting ? dictionary.loading : feedback && dictionary[feedback]}

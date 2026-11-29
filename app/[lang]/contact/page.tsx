@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 
 import ContactForm from "@/components/Contact/ContactForm";
+import Reveal from "@/components/Route/Reveal";
 import { getLinks } from "@/datas/links";
 import { hasLocale } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n/dictionaries";
@@ -41,7 +42,7 @@ export default async function Page({ params }: PageProps) {
                     <li key={url} className="first:max-sm:w-full">
                         <a
                             href={url}
-                            className="inline-flex min-h-11 items-center font-medium text-accent underline underline-offset-4 hover:no-underline"
+                            className="inline-flex min-h-11 min-w-11 items-center font-medium text-accent underline underline-offset-4 hover:no-underline"
                         >
                             {name}
                         </a>
@@ -52,7 +53,7 @@ export default async function Page({ params }: PageProps) {
                 <h2 id="contact-form" className="mb-3 text-2xl font-semibold tracking-tight md:text-[1.75rem]">
                     {contact.formTitle}
                 </h2>
-                <ContactForm dictionary={contact} />
+                <Reveal><ContactForm dictionary={contact} /></Reveal>
             </section>
         </div>
     );

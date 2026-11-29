@@ -38,12 +38,12 @@ export default async function Page({ params }: PageProps) {
     return (
         <div className="py-8 md:py-12">
             <h1 className="mb-4 text-4xl font-bold tracking-tight md:mb-6">{about.title}</h1>
-            <p className="max-w-[68ch] text-muted-foreground">{about.introduction}</p>
+            <p className="max-w-[60ch] text-muted-foreground">{about.introduction}</p>
             <section aria-labelledby="agentic-development" className="mt-8 md:mt-12">
                 <h2 id="agentic-development" className="text-2xl font-semibold tracking-tight md:text-[1.75rem]">
                     {about.workflowTitle}
                 </h2>
-                <div className="mt-4 flex max-w-[68ch] flex-col gap-4 text-muted-foreground">
+                <div className="mt-4 flex max-w-[60ch] flex-col gap-4 text-muted-foreground">
                     <p>{about.workflow}</p>
                     <p>{about.workflowReview}</p>
                 </div>

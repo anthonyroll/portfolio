@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
-import { m } from "motion/react";
+import * as m from "motion/react-m";
 
 import { ModeToggle } from "@/components/Theme/theme-toggle";
 import { Button } from "@/components/ui/button";

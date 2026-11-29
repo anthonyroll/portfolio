@@ -2,9 +2,9 @@
 name: "Anthony Rolland Portfolio"
 description: "Text-first design system for Anthony Rolland’s engineering portfolio."
 colors:
-  primary: "#9bb9f3"
+  primary: "#f2cd38"
   on-primary: "#101010"
-  primary-light: "#2555a5"
+  primary-light: "#825900"
   on-primary-light: "#ffffff"
   background: "#101010"
   card: "#191919"
@@ -154,7 +154,7 @@ components:
     textColor: "{colors.muted-foreground}"
     typography: "{typography.technical-label}"
     rounded: "{rounded.control-card}"
-    padding: "2px 10px"
+    padding: "4px 10px"
   button-primary-light:
     backgroundColor: "{colors.primary-light}"
     textColor: "{colors.on-primary-light}"
@@ -181,7 +181,7 @@ components:
 
 **Creative North Star: "Sober, text-first presentation"**
 
-The portfolio uses a flat, restrained layout for technical work. Strong headings establish the reading order, a single blue accent identifies actions, and a neutral surface gives project artwork room to stand out. The shell works across both languages and both themes.
+Home introduces Anthony’s back-end work and internship availability before a single climbing profile leads into his projects. Contours stay faint across the site. Text, controls and project artwork carry the hierarchy in both languages.
 
 **Key Characteristics**
 
@@ -190,10 +190,10 @@ The portfolio uses a flat, restrained layout for technical work. Strong headings
 
 ## Colors
 
-A single blue accent sits against neutral backgrounds in both themes. The dark palette is the default. Light and System are available in the theme menu.
+Jersey yellow on charcoal and deep amber on off-white identify actions and waypoints. The dark palette is the default. Light and System are available in the theme menu.
 
 - Use `primary` or `primary-light` for the main action, text links, focus outlines, and project status. Pair a solid accent fill with the corresponding `on-primary` token.
-- Blend the accent toward the regular foreground for the role and internship availability on Home. Use solid text in forced-colors mode.
+- Use solid foreground for the role and solid accent for availability. Keep both visible from the first paint.
 - Use `background` for the document and sticky header, `card` for cards and menus, and `muted-foreground` for supporting copy. Adapt each role to the active theme.
 - Use `border` for separators and card edges, and `input` for the stronger border of fields and outline controls. The control border is shared by both themes.
 - Use `destructive` and `destructive-light` on invalid field borders and error messages.
@@ -204,14 +204,14 @@ The active palette and semantic aliases come from `@app/globals.css`.
 
 Inter is used for headings, reading and interface text. The Home name uses the compact display below 768px and the wide display from 768px. Standard page titles use `page-title` at both widths.
 
-Use the section-title roles for section headings. Project cards use their own smaller titles. Use `body` for descriptions and prose, `control` for button and navigation text, and `field` for entered text. Use monospace for technology tags, project status and timeline dates.
+Use the section-title roles for section headings. Project cards use their own smaller titles. Use `body` for descriptions and prose, `control` for button and navigation text, and `field` for entered text. Use monospace for stage numbers, technology tags, project status and timeline dates.
 
 ## Layout
 
-- Center the shared header, main and footer on a shell capped at 1100px. Use 16px gutters below 768px and 32px from 768px. Cap reading and form content at 68ch.
+- Center the shared header, main and footer on a shell capped at 1100px. Use 16px gutters below 768px and 32px from 768px. Keep prose within 60ch and forms within 68ch.
 - Use the 4px grid for spacing. The repeated steps are 4, 8, 12, 16, 24, 32, 48 and 64px. Project cards use a 16px gap with one column below 640px, two from 640px and three from 960px.
 - The header stays at the top. It is 56px below 768px and 64px from 768px. Anchor navigation uses the header height plus 16px of clearance.
-- The selected projects on Home stack until 768px, then form three columns. The contact name and email fields share a row from 640px. At that width, About also places its timeline dates beside the entries.
+- The selected projects on Home stack until 768px, then form three columns. The contact name and email fields share a row from 640px. About uses a vertical chronology below 960px. On wider screens, five stops share a rising profile. Flags mark the two events.
 
 ## Elevation & Depth
 
@@ -228,7 +228,7 @@ Controls, cards and the portrait share an 8px corner radius. Use 1px borders on 
 - **Footer.** Group the CV and profile links separately from the two-language segmented control. The active segment uses the accent fill and an accessible current state. Use the shared card radius and border.
 - **Project card.** Use the same border and surface for the text-only preview and the media card. Card content is padded 16px below 768px and 24px from 768px. Keep the source link at the bottom so links in a row align.
 - **Fields.** Keep a visible label above each control. Single-line inputs are 44px tall. The message field starts at 112px and can grow vertically. Invalid fields show a stronger color and an associated message. Submission feedback is announced in a live region.
-- **Motion.** Use 150ms for control color changes, drawer transitions and the sliding language indicator. The reduced-motion preference removes transitions and animations.
+- **Motion.** The hero profile draws once. Below-fold reveals travel 12px over 360ms with 50ms between cards. The two active indicators slide for 170ms. Locale and theme controls have a 36px visible face and a 44px target. Reduced motion shows content immediately.
 
 ## Do's and Don'ts
 

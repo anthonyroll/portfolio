@@ -27,7 +27,7 @@ export default function ScrollProgress() {
     ];
     return paths.map(({ box, path, className }) => (
         <svg key={box} aria-hidden="true" viewBox={box} preserveAspectRatio="none"
-            className={`pointer-events-none fixed z-40 text-accent motion-reduce:hidden ${className}`} fill="none">
+            className={`pointer-events-none fixed z-40 text-accent motion-reduce:hidden! ${className}`} fill="none">
             <path d={path} stroke="var(--border)" vectorEffect="non-scaling-stroke" />
             <m.path d={path} stroke="currentColor" strokeWidth="2" style={{ pathLength: length }}
                 vectorEffect="non-scaling-stroke" />

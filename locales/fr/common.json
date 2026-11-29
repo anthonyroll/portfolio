@@ -1,12 +1,12 @@
 {
     "metadata": {
         "title": "Anthony Rolland | Ingénieur logiciel back-end en alternance",
-        "description": "Ingénieur logiciel en alternance, orienté back-end, je développe avec des agents de code. Je cherche un stage à l’étranger à partir de mai 2027.",
+        "description": "Ingénieur logiciel en alternance chez SNCF Connect & Tech, je développe des API Spring Boot côté back-end. Je cherche un stage à l’étranger à partir de mai 2027.",
         "siteName": "Portfolio d’Anthony Rolland",
         "ogImageAlt": "Aperçu du site d’Anthony Rolland",
         "jobTitle": "Ingénieur logiciel back-end en alternance",
-        "personDescription": "Anthony Rolland étudie l’informatique et la cybersécurité à l’INSA Hauts-de-France. Il développe en alternance côté back-end avec GitHub Copilot et utilise Codex sur ses projets personnels.",
-        "websiteDescription": "Le parcours et les projets d’Anthony Rolland, ingénieur logiciel back-end en alternance."
+        "personDescription": "Anthony Rolland étudie l’informatique et la cybersécurité à l’INSA Hauts-de-France. En alternance chez SNCF Connect & Tech, il développe des API Spring Boot avec GitHub Copilot et utilise Codex sur ses projets personnels.",
+        "websiteDescription": "Le parcours et les projets d’Anthony Rolland, ingénieur logiciel en alternance chez SNCF Connect & Tech."
     },
     "nav": {
         "home": "Accueil",
@@ -26,8 +26,8 @@
         "system": "Système"
     },
     "home": {
-        "headline": "Je suis ingénieur logiciel en alternance, orienté back-end.",
-        "agenticDevelopment": "J’utilise des agents de code au quotidien. Je pars d’une spécification et je m’appuie sur des skills et des prompts ciblés.",
+        "headline": "Je développe des API Spring Boot chez SNCF Connect & Tech, en alternance côté back-end.",
+        "agenticDevelopment": "Chaque jour, je code avec des agents. Je pars d’une spécification, puis je leur donne le contexte avec des skills et des prompts ciblés.",
         "internshipCallout": "Je cherche un stage en ingénierie logicielle à l’étranger à partir de mai 2027.",
         "portraitAlt": "Portrait d’Anthony Rolland",
         "featuredTitle": "Quelques projets",
@@ -40,11 +40,11 @@
     },
     "about": {
         "title": "À propos",
-        "description": "J’étudie l’informatique et la cybersécurité à l’INSA Hauts-de-France. En alternance, je développe côté back-end avec GitHub Copilot.",
-        "introduction": "Chez SNCF Connect & Tech, je développe et maintiens des API Spring Boot en utilisant le développement agentique. Sur mon temps libre, je crée une API qui répond à des questions sur des documents avec Spring AI et pgvector.",
+        "description": "J’étudie l’informatique et la cybersécurité à l’INSA Hauts-de-France. En alternance chez SNCF Connect & Tech, je développe côté back-end avec GitHub Copilot.",
+        "introduction": "Chez SNCF Connect & Tech, je développe et maintiens les API Spring Boot qui gèrent les données des gares et de leurs équipements. Sur mon temps libre, je construis une API pour interroger des documents avec Spring AI et pgvector.",
         "workflowTitle": "Comment je travaille avec l’IA",
         "workflow": "J’utilise GitHub Copilot au travail et Codex sur mes projets personnels. Je pratique le développement guidé par les spécifications (SDD). Avant de coder, je précise le comportement attendu et les critères d’acceptation.",
-        "workflowReview": "Je réutilise des skills pour les tâches récurrentes et j’écris des prompts ciblés pour donner à l’agent le contexte utile. Ça m’aide à économiser des tokens et à obtenir une réponse exploitable en moins d’échanges. Je relis le code et je vérifie qu’il répond à la spécification.",
+        "workflowReview": "Quand une tâche revient souvent, j’en garde les consignes dans un skill. Dans le prompt, je précise ce qui change pour cette tâche. J’utilise moins de tokens et il me faut moins d’allers-retours. Je relis ensuite le code en reprenant les critères de la spécification.",
         "experienceTitle": "Mon parcours",
         "experience": [
             {
@@ -98,12 +98,12 @@
             "inProgress": "En cours"
         },
         "descriptions": {
-            "rag": "Cette API REST Spring Boot répond aux questions sur des documents par RAG. PostgreSQL et pgvector stockent les vecteurs. Ollama génère les réponses en local.",
+            "rag": "Cette API REST Spring Boot retrouve les passages utiles dans PostgreSQL avec pgvector. Un modèle Ollama s’en sert pour répondre aux questions sur les documents, en local.",
             "picitApi": "PicIt est un réseau social. Son API REST est écrite en Java avec Spring Boot et utilise MongoDB et Neo4j.",
             "picitFront": "L’interface web du réseau social PicIt utilise Next.js et TypeScript. La mise en forme se fait avec Tailwind CSS.",
-            "fcrypt": "FCrypt chiffre les fichiers texte, image, audio et vidéo depuis le terminal. L’outil est écrit en Java avec Spring Shell.",
+            "fcrypt": "FCrypt chiffre des fichiers texte, image, audio ou vidéo depuis le terminal. L’outil est écrit en Java avec Spring Shell.",
             "clearLinks": "Ces contrats intelligents permettent de voter, de faire des dons et de soutenir des créateurs. Ils tournent sur Sepolia, un réseau de test d’Ethereum.",
-            "rythmopolis": "Rythmopolis est un projet autour des événements musicaux. Son site utilise Angular et Tailwind CSS."
+            "rythmopolis": "Rythmopolis est un site consacré aux événements musicaux, développé avec Angular et Tailwind CSS."
         },
         "encryptionTag": "Chiffrement",
         "sourceLabel": "Voir le code de {project} sur GitHub",
@@ -111,7 +111,7 @@
     },
     "contact": {
         "title": "Contact",
-        "description": "Pour m’écrire, utilisez le formulaire ou mon adresse e-mail. Vous me trouverez aussi sur LinkedIn et GitHub.",
+        "description": "Vous pouvez m’écrire via le formulaire ou par e-mail. Je suis aussi sur LinkedIn et GitHub.",
         "formTitle": "M’écrire",
         "success": "Votre message a été envoyé. Merci de m’avoir écrit.",
         "loading": "Envoi en cours…",
@@ -125,7 +125,7 @@
         },
         "validation": {
             "name": "Indiquez un nom d’au moins 2 caractères.",
-            "email": "Vérifiez que votre adresse e-mail est valide.",
+            "email": "Saisissez une adresse e-mail valide.",
             "subject": "Ajoutez un objet d’au moins 2 caractères.",
             "message": "Écrivez un message d’au moins 10 caractères."
         },

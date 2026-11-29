@@ -1,10 +1,16 @@
 import Image from "next/image";
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
 
 import ProjectTags from "@/components/Projects/ProjectTags";
 import Reveal from "@/components/Route/Reveal";
 import { Card, CardContent, CardFooter, CardHeader } from "@/components/ui/card";
 import type Project from "@/datas/interfaces/projects";
 import type { Dictionary } from "@/lib/i18n/dictionaries";
+
+const ragArtworkPath = "/projects/6/rag-api.svg";
+// Paint the small, repository-owned lead illustration with the server HTML.
+const ragArtwork = readFileSync(join(process.cwd(), "public", ragArtworkPath), "utf8");
 
 interface ProjectCardProps {
     project: Project;
@@ -20,9 +26,16 @@ export default function ProjectCard({ project, labels, summary, index }: Project
             <Card className="flex h-full flex-col overflow-hidden rounded-lg border-border bg-card shadow-none">
                 {!summary && (
                     <div className="relative aspect-video border-b border-border">
-                        <Image src={project.image} alt="" fill preload={index === 0}
-                            sizes="(min-width: 1100px) 330px, (min-width: 960px) 32vw, (min-width: 640px) 48vw, 92vw"
-                            className="object-contain" />
+                        {project.image === ragArtworkPath ? (
+                            <div aria-hidden="true" className="absolute inset-0 [&>svg]:block [&>svg]:size-full"
+                                dangerouslySetInnerHTML={{ __html: ragArtwork }} />
+                        ) : (
+                            <Image src={project.image} alt="" fill preload={index === 0}
+                                fetchPriority={index === 0 ? "high" : undefined}
+                                decoding={index === 0 ? "sync" : "async"}
+                                sizes="(min-width: 1100px) 330px, (min-width: 960px) 32vw, (min-width: 640px) 48vw, 92vw"
+                                className="object-contain" />
+                        )}
                     </div>
                 )}
                 <CardHeader className="gap-2 space-y-0 p-4 pb-2 md:px-6 md:pt-6">
