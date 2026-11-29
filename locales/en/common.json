@@ -80,7 +80,7 @@
             "inProgress": "In progress"
         },
         "descriptions": {
-            "rag": "This Spring Boot REST API uses retrieval-augmented generation (RAG) to answer questions about documents. It stores their embeddings in PostgreSQL with pgvector and generates answers with local Ollama models.",
+            "rag": "This Spring Boot REST API answers questions about documents using RAG. PostgreSQL and pgvector store the vectors. Ollama generates answers locally.",
             "picitApi": "PicIt is a social network. Its REST API uses Java, Spring Boot, MongoDB, and Neo4j.",
             "picitFront": "The PicIt social network’s web interface runs on Next.js. It uses TypeScript and Tailwind CSS.",
             "fcrypt": "FCrypt encrypts text, image, audio, and video files from the command line. It’s written in Java with Spring Shell.",

@@ -1,12 +1,12 @@
 <svg width="1200" height="675" viewBox="0 0 1200 675" fill="none" xmlns="http://www.w3.org/2000/svg">
     <rect width="1200" height="675" fill="#101010"/>
-    <g stroke="#9BB9F3" stroke-width="2">
+    <g stroke="#F2CD38" stroke-width="2">
         <path d="M892 174L1034 256V420L892 502L750 420V256Z"/>
         <path d="M892 227L988 282V394L892 449L796 394V282Z"/>
         <path d="M892 280L942 309V367L892 396L842 367V309Z"/>
         <path d="M750 256L842 309M942 309L1034 256M1034 420L942 367M842 367L750 420M892 174V280M892 396V502"/>
     </g>
-    <g fill="#9BB9F3">
+    <g fill="#F2CD38">
         <circle cx="892" cy="174" r="6"/>
         <circle cx="1034" cy="256" r="6"/>
         <circle cx="1034" cy="420" r="6"/>
