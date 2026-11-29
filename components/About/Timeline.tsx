@@ -20,6 +20,7 @@ export default function Timeline({ about }: { about: Dictionary["about"] }) {
             {stops.map((stop, i) => {
                 const height = 68 - i * 12;
                 const offset = 5 + i * 4;
+                const Title = stop.event ? "p" : "h4";
                 return (
                     <li key={stop.title} className="relative pb-6 pl-12 last:pb-0 lg:px-0 lg:pb-0">
                         <svg aria-hidden="true" viewBox="0 0 36 100" preserveAspectRatio="none"
@@ -38,7 +39,7 @@ export default function Timeline({ about }: { about: Dictionary["about"] }) {
                         </svg>
                         <div className="lg:pr-4">
                             <p className="font-mono text-label text-muted-foreground">{stop.period}</p>
-                            <h3 className={stop.event ? "mt-1 text-sm font-medium" : "mt-1 font-semibold leading-snug"}>{stop.title}</h3>
+                            <Title className={stop.event ? "mt-1 text-sm font-medium" : "mt-1 font-semibold leading-snug"}>{stop.title}</Title>
                             {stop.organization && <p className="mt-1 text-sm text-muted-foreground">{stop.organization}</p>}
                             {"detail" in stop && stop.detail && <p className="mt-2 text-sm text-muted-foreground">{stop.detail}</p>}
                         </div>

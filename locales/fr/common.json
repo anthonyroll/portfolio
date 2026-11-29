@@ -26,17 +26,10 @@
         "system": "Système"
     },
     "home": {
-        "headline": "Je développe des API Spring Boot chez SNCF Connect & Tech, en alternance côté back-end.",
+        "headline": "Ingénieur logiciel en alternance",
         "agenticDevelopment": "Chaque jour, je code avec des agents. Je pars d’une spécification, puis je leur donne le contexte avec des skills et des prompts ciblés.",
         "internshipCallout": "Je cherche un stage en ingénierie logicielle à l’étranger à partir de mai 2027.",
-        "portraitAlt": "Portrait d’Anthony Rolland",
-        "featuredTitle": "Quelques projets",
-        "allProjects": "Tous les projets",
-        "projectSummaries": {
-            "1": "L’API REST du réseau social PicIt, en Java avec Spring Boot.",
-            "3": "Un outil Java pour chiffrer des fichiers depuis le terminal.",
-            "6": "Une API Spring Boot pour poser des questions sur des documents, avec PostgreSQL et Ollama."
-        }
+        "portraitAlt": "Portrait d’Anthony Rolland"
     },
     "about": {
         "title": "À propos",

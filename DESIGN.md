@@ -211,7 +211,7 @@ Use the section-title roles for section headings. Project cards use their own sm
 - Center the shared header, main and footer on a shell capped at 1100px. Use 16px gutters below 768px and 32px from 768px. Keep prose within 60ch and forms within 68ch.
 - Use the 4px grid for spacing. The repeated steps are 4, 8, 12, 16, 24, 32, 48 and 64px. Project cards use a 16px gap with one column below 640px, two from 640px and three from 960px.
 - The header stays at the top. It is 56px below 768px and 64px from 768px. Anchor navigation uses the header height plus 16px of clearance.
-- The selected projects on Home stack until 768px, then form three columns. The contact name and email fields share a row from 640px. About uses a vertical chronology below 960px. On wider screens, five stops share a rising profile. Flags mark the two events.
+- Each language has one scrolling page with a hero, the six projects, About and Contact. The contact name and email fields share a row from 640px. About uses a vertical chronology below 960px. On wider screens, five stops share a rising profile. Flags mark the two events.
 
 ## Elevation & Depth
 
@@ -226,9 +226,9 @@ Controls, cards and the portrait share an 8px corner radius. Use 1px borders on 
 - **Primary and outline buttons.** Use the filled action for the main task and the outline for secondary actions and header controls. The button height is 44px. The filled button softens its fill on hover, and the outline button takes the card surface. Preserve the focus outline and keep the button in place while the form submits.
 - **Navigation.** Inline links appear from 768px. The active link uses the foreground color and an underline, with `aria-current` for assistive technology. At narrower widths a right drawer (288px, capped by the viewport) holds the route links. A 36px icon-only theme button is centered with the links and has a localized accessible name. Preserve the skip link, drawer focus trap and focus return.
 - **Footer.** Group the CV and profile links separately from the two-language segmented control. The active segment uses the accent fill and an accessible current state. Use the shared card radius and border.
-- **Project card.** Use the same border and surface for the text-only preview and the media card. Card content is padded 16px below 768px and 24px from 768px. Keep the source link at the bottom so links in a row align.
+- **Project card.** Each project has one media card. Card content is padded 16px below 768px and 24px from 768px. Keep the source link at the bottom so links in a row align.
 - **Fields.** Keep a visible label above each control. Single-line inputs are 44px tall. The message field starts at 112px and can grow vertically. Invalid fields show a stronger color and an associated message. Submission feedback is announced in a live region.
-- **Motion.** The hero profile draws once. Below-fold reveals travel 12px over 360ms with 50ms between cards. The two active indicators slide for 170ms. Locale and theme controls have a 36px visible face and a 44px target. Reduced motion shows content immediately.
+- **Motion.** The hero profile draws once. A cyclist follows its slope as the reader scrolls past the introduction. Below-fold reveals travel 12px over 360ms with 50ms between cards. The two active indicators slide for 170ms. Locale and theme controls have a 36px visible face and a 44px target. Reduced motion keeps the cyclist still and shows content immediately.
 
 ## Do's and Don'ts
 

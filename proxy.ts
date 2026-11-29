@@ -7,8 +7,11 @@ import {
     getLocalizedPathname,
     hasLocale,
     localeCookieName,
+    removeLocaleFromPathname,
     type Locale,
 } from "@/lib/i18n/config";
+
+const sectionPaths = new Set(["/about", "/contact", "/projects"]);
 
 function getPreferredLocale(request: NextRequest): Locale {
     const cookieLocale = request.cookies.get(localeCookieName)?.value;
@@ -52,16 +55,15 @@ export function proxy(request: NextRequest) {
     const { pathname } = request.nextUrl;
     const pathnameLocale = getLocaleFromPathname(pathname);
 
-    if (pathnameLocale) {
-        return NextResponse.next();
-    }
+    const localPath = removeLocaleFromPathname(pathname);
+    const isSection = sectionPaths.has(localPath);
+    if (pathnameLocale && !isSection) return NextResponse.next();
 
-    const locale = getPreferredLocale(request);
-    const redirectUrl = request.nextUrl.clone();
-
-    redirectUrl.pathname = getLocalizedPathname(locale, pathname);
-
-    return NextResponse.redirect(redirectUrl);
+    const locale = pathnameLocale ?? getPreferredLocale(request);
+    const destination = request.nextUrl.clone();
+    destination.pathname = getLocalizedPathname(locale, isSection ? "/" : localPath);
+    if (isSection) destination.hash = localPath.slice(1);
+    return NextResponse.redirect(destination, pathnameLocale ? 308 : 307);
 }
 
 export const config = {

@@ -1,18 +1,21 @@
-import { MetadataRoute } from "next";
+import type { MetadataRoute } from "next";
 
 import { getLocalizedPathname, locales } from "@/lib/i18n/config";
 
 export default function sitemap(): MetadataRoute.Sitemap {
     const baseUrl = "https://anthonyrol.me";
     const lastModified = new Date();
-    const pages = ["/", "/about", "/projects", "/contact"];
-
-    return locales.flatMap((locale) =>
-        pages.map((page) => ({
-            url: `${baseUrl}${getLocalizedPathname(locale, page)}`,
-            lastModified,
-            changeFrequency: page === "/" ? "weekly" : "monthly",
-            priority: page === "/" ? 1 : 0.8,
-        })),
+    const localizedUrls = Object.fromEntries(
+        locales.map((locale) => [locale, `${baseUrl}${getLocalizedPathname(locale)}`]),
     );
+
+    return locales.map((locale) => ({
+        url: localizedUrls[locale],
+        lastModified,
+        changeFrequency: "weekly",
+        priority: 1,
+        alternates: {
+            languages: localizedUrls,
+        },
+    }));
 }

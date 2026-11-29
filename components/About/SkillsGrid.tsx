@@ -9,9 +9,9 @@ interface SkillsGridProps {
 export default function SkillsGrid({ locale, title }: SkillsGridProps) {
     return (
         <section aria-labelledby="technical-skills" className="mt-8 md:mt-12">
-            <h2 id="technical-skills" className="mb-4 text-2xl font-semibold tracking-tight md:text-[1.75rem]">
+            <h3 id="technical-skills" className="mb-4 text-2xl font-semibold tracking-tight md:text-[1.75rem]">
                 {title}
-            </h2>
+            </h3>
             <dl className="divide-y divide-border border-y border-border">
                 {getSkills(locale).map((category) => (
                     <div key={category.name} className="grid gap-1 py-4 sm:grid-cols-[10rem_1fr] sm:gap-4">

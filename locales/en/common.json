@@ -26,17 +26,10 @@
         "system": "System"
     },
     "home": {
-        "headline": "I build Spring Boot APIs at SNCF Connect & Tech as an apprentice back-end software engineer.",
+        "headline": "Apprentice software engineer",
         "agenticDevelopment": "I code with agents every day. I start with a spec, then give them the context they need through skills and focused prompts.",
         "internshipCallout": "I’m looking for a software engineering internship abroad starting in May 2027.",
-        "portraitAlt": "Portrait of Anthony Rolland",
-        "featuredTitle": "A few projects",
-        "allProjects": "All projects",
-        "projectSummaries": {
-            "1": "The PicIt social network’s REST API, written in Java with Spring Boot.",
-            "3": "A Java tool for encrypting files from the command line.",
-            "6": "A Spring Boot API for asking questions about documents, using PostgreSQL and Ollama."
-        }
+        "portraitAlt": "Portrait of Anthony Rolland"
     },
     "about": {
         "title": "About",
