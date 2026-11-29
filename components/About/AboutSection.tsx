@@ -6,6 +6,7 @@ import Reveal from "@/components/Route/Reveal";
 import { Card } from "@/components/ui/card";
 import type { Locale } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n/dictionaries";
+import { cn } from "@/lib/utils";
 
 export default function AboutSection({ locale }: { locale: Locale }) {
     const { about } = getDictionary(locale);
@@ -45,7 +46,10 @@ export default function AboutSection({ locale }: { locale: Locale }) {
                                         height={600}
                                         loading="lazy"
                                         sizes="(min-width: 1100px) 460px, (min-width: 768px) calc(50vw - 90px), calc(100vw - 66px)"
-                                        className="mb-4 h-auto w-full rounded-md"
+                                        className={cn(
+                                            "mb-4 h-auto w-full rounded-md",
+                                            event.photo === "/events/vivatech-quantum-system-two-stand.webp" && "aspect-[6/5] object-cover",
+                                        )}
                                     />
                                     <h4 className="text-xl font-semibold leading-tight">{event.name}</h4>
                                     <p className="mt-2 font-mono text-label text-muted-foreground">

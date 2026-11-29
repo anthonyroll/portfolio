@@ -34,7 +34,7 @@
     "about": {
         "title": "About",
         "description": "I study computer science and cybersecurity at INSA Hauts-de-France. As an apprentice at SNCF Connect & Tech, I use GitHub Copilot for back-end development.",
-        "introduction": "At SNCF Connect & Tech, I build and maintain the Spring Boot APIs that manage data about train stations and their equipment. Outside work, I’m building an API that lets me ask questions about documents using Spring AI and pgvector.",
+        "introduction": "I enjoy coding, especially back-end work. In my spare time, I build my own tools with AI agents.",
         "workflowTitle": "How I work with AI",
         "workflow": "I use GitHub Copilot at work and Codex on my personal projects. I follow spec-driven development (SDD), starting with the expected behavior and acceptance criteria before writing code.",
         "workflowReview": "When a task comes up often, I keep its instructions in a skill. In the prompt, I tell the agent what’s different this time. That saves tokens and cuts down on back-and-forth. I then review the code against the criteria in the spec.",
