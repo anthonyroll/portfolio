@@ -4,53 +4,18 @@ import SkillsGrid from "@/components/About/SkillsGrid";
 import Timeline from "@/components/About/Timeline";
 import Reveal from "@/components/Route/Reveal";
 import { Card } from "@/components/ui/card";
+import { interestLinks } from "@/datas/links";
 import type { Locale } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n/dictionaries";
 import { cn } from "@/lib/utils";
 
-const spotifyUser = "312epzesjopdjeswdfspr7e2ophq";
-const listeningCard = `https://spotify-recently-played.jeffreyca.workers.dev/svg?user=${spotifyUser}&count=3&width=360&header=0&time=0&profile=off&now_playing=0&radius=8`;
-
 export default function AboutSection({ locale }: { locale: Locale }) {
     const { about } = getDictionary(locale);
-    const profiles = [
-        { label: about.letterboxdLabel, href: "https://letterboxd.com/potla/" },
-        { label: about.spotifyLabel, href: `https://open.spotify.com/user/${spotifyUser}` },
-    ];
 
     return (
         <section id="about" tabIndex={-1} aria-labelledby="about-title" className="border-t border-border py-10 md:py-16">
             <Reveal><h2 id="about-title" className="mb-5 text-3xl font-bold tracking-tight md:mb-8 md:text-4xl">{about.title}</h2></Reveal>
-            <div className="grid items-start gap-x-12 gap-y-5 md:grid-cols-[1fr_minmax(0,22.5rem)]">
-                <div>
-                    <p className="max-w-[60ch] text-muted-foreground">{about.introduction}</p>
-                    <ul role="list" className="mt-2 flex flex-wrap gap-x-5">
-                        {profiles.map(({ label, href }) => (
-                            <li key={href}>
-                                <a href={href} className="inline-flex min-h-11 items-center underline underline-offset-4 hover:text-accent">
-                                    {label}
-                                </a>
-                            </li>
-                        ))}
-                    </ul>
-                </div>
-                <Reveal fadeOnly className="w-full max-w-90 motion-reduce:opacity-100!">
-                    <figure>
-                        <figcaption className="mb-2 text-sm font-semibold">{about.listeningTitle}</figcaption>
-                        {(["light", "dark"] as const).map((theme) => {
-                            const colors = theme === "light"
-                                ? "bg_color=ffffff&text_color=191919&artist_color=565656"
-                                : "bg_color=191919&text_color=f2f2f2&artist_color=b4b4b4";
-                            const src = `${listeningCard}&theme=${theme}&${colors}`;
-                            return (
-                                <a key={theme} href={src} className={cn("rounded-lg", theme === "light" ? "block dark:hidden" : "hidden dark:block")}>
-                                    <Image src={src} alt={about.listeningAlt} width={360} height={168} unoptimized loading="lazy" className="aspect-360/168 h-auto w-full" />
-                                </a>
-                            );
-                        })}
-                    </figure>
-                </Reveal>
-            </div>
+            <p className="max-w-[60ch] text-muted-foreground">{about.introduction}</p>
             <section aria-labelledby="agentic-development" className="mt-8 md:mt-12">
                 <h3 id="agentic-development" className="text-2xl font-semibold tracking-tight md:text-[1.75rem]">
                     {about.workflowTitle}
@@ -99,6 +64,18 @@ export default function AboutSection({ locale }: { locale: Locale }) {
                 </ul>
             </section>
             <Reveal className="max-w-[68ch]"><SkillsGrid locale={locale} title={about.skillsTitle} /></Reveal>
+            <section aria-labelledby="beyond-tech" className="mt-8 md:mt-12">
+                <h3 id="beyond-tech" className="text-lg font-semibold">{about.beyondTechTitle}</h3>
+                <ul role="list" className="flex flex-wrap gap-x-5">
+                    {interestLinks.map(({ name, url }) => (
+                        <li key={url}>
+                            <a href={url} className="inline-flex min-h-11 items-center font-medium text-accent underline underline-offset-4 hover:no-underline">
+                                {name}
+                            </a>
+                        </li>
+                    ))}
+                </ul>
+            </section>
         </section>
     );
 }
