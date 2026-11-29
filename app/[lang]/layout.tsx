@@ -138,7 +138,7 @@ export default async function RootLayout({ children, params }: LayoutProps) {
     };
 
     return (
-        <html lang={lang} suppressHydrationWarning>
+        <html lang={lang} data-scroll-behavior="smooth" className="motion-safe:scroll-smooth" suppressHydrationWarning>
             <body className={inter.className + " flex min-h-screen flex-col bg-background text-foreground antialiased"}>
                 <ThemeProvider attribute="class" defaultTheme="dark" enableSystem disableTransitionOnChange>
                     <a

@@ -3,7 +3,7 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 
 import ProjectTags from "@/components/Projects/ProjectTags";
-import Reveal from "@/components/Route/Reveal";
+import Reveal, { Press } from "@/components/Route/Reveal";
 import { Card, CardContent, CardFooter, CardHeader } from "@/components/ui/card";
 import type Project from "@/datas/interfaces/projects";
 import type { Dictionary } from "@/lib/i18n/dictionaries";
@@ -20,7 +20,7 @@ interface ProjectCardProps {
 
 export default function ProjectCard({ project, labels, index }: ProjectCardProps) {
     return (
-        <Reveal card index={index % 3} immediate={index === 0} className="min-w-0">
+        <Reveal fadeOnly index={index % 3} immediate={index === 0} className="min-w-0 motion-reduce:opacity-100!">
             <Card className="flex h-full flex-col overflow-hidden rounded-lg border-border bg-card shadow-none">
                 <div className="relative aspect-video border-b border-border">
                     {project.image === ragArtworkPath ? (
@@ -46,10 +46,12 @@ export default function ProjectCard({ project, labels, index }: ProjectCardProps
                     <ProjectTags tags={project.tags} />
                 </CardContent>
                 <CardFooter className="px-4 pb-3 md:px-6 md:pb-4">
-                    <a href={project.githubUrl} aria-label={labels.sourceLabel.replace("{project}", project.title)}
-                        className="inline-flex min-h-11 min-w-11 items-center text-sm font-medium text-accent underline underline-offset-4 hover:no-underline">
-                        {labels.cta}
-                    </a>
+                    <Press>
+                        <a href={project.githubUrl} aria-label={labels.sourceLabel.replace("{project}", project.title)}
+                            className="inline-flex min-h-11 min-w-11 items-center text-sm font-medium text-accent underline underline-offset-4 hover:no-underline">
+                            {labels.cta}
+                        </a>
+                    </Press>
                 </CardFooter>
             </Card>
         </Reveal>

@@ -36,8 +36,8 @@ export default function LocaleSwitcher({
                 window.history.replaceState(window.history.state, "", navigation.destination + navigation.hash);
             }
             activeLink.current?.focus({ preventScroll: true });
-            window.scrollTo(0, navigation.scrollTop);
-            activeLink.current?.scrollIntoView({ block: "nearest", inline: "nearest" });
+            window.scrollTo({ top: navigation.scrollTop, behavior: "instant" });
+            activeLink.current?.scrollIntoView({ block: "nearest", inline: "nearest", behavior: "instant" });
         }
         return () => window.clearTimeout(navigationTimer.current);
     }, [pathname]);

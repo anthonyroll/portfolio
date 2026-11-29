@@ -228,7 +228,7 @@ Controls, cards and the portrait share an 8px corner radius. Use 1px borders on 
 - **Footer.** Group the CV and profile links separately from the two-language segmented control. The active segment uses the accent fill and an accessible current state. Use the shared card radius and border.
 - **Project card.** Each project has one media card. Card content is padded 16px below 768px and 24px from 768px. Keep the source link at the bottom so links in a row align.
 - **Fields.** Keep a visible label above each control. Single-line inputs are 44px tall. The message field starts at 112px and can grow vertically. Invalid fields show a stronger color and an associated message. Submission feedback is announced in a live region.
-- **Motion.** The hero profile draws once. A cyclist follows its slope as the reader scrolls past the introduction. Below-fold reveals travel 12px over 360ms with 50ms between cards. The two active indicators slide for 170ms. Locale and theme controls have a 36px visible face and a 44px target. Reduced motion keeps the cyclist still and shows content immediately.
+- **Motion.** The hero profile draws once. A cyclist follows its slope as the reader scrolls past the introduction. Section links use native smooth scrolling. Project cards fade in place over 360ms with a 50ms stagger. The lead card is visible immediately. Other below-fold reveals travel 12px. The two active indicators slide for 170ms. Locale and theme controls have a 36px visible face and a 44px target. Reduced motion keeps the cyclist still and makes anchor jumps and reveals immediate.
 
 ## Do's and Don'ts
 
