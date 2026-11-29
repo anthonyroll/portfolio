@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 import SkillsGrid from "@/components/About/SkillsGrid";
 import Timeline from "@/components/About/Timeline";
 import Reveal from "@/components/Route/Reveal";
@@ -36,6 +38,15 @@ export default function AboutSection({ locale }: { locale: Locale }) {
                         <li key={event.name}>
                             <Reveal index={index} className="h-full">
                                 <Card className="h-full rounded-lg border-border p-4 shadow-none md:p-6">
+                                    <Image
+                                        src={event.photo}
+                                        alt={event.photoAlt}
+                                        width={960}
+                                        height={600}
+                                        loading="lazy"
+                                        sizes="(min-width: 1100px) 460px, (min-width: 768px) calc(50vw - 90px), calc(100vw - 66px)"
+                                        className="mb-4 h-auto w-full rounded-md"
+                                    />
                                     <h4 className="text-xl font-semibold leading-tight">{event.name}</h4>
                                     <p className="mt-2 font-mono text-label text-muted-foreground">
                                         {event.date} · {event.place} · {event.role}

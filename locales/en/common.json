@@ -69,6 +69,8 @@
         "events": [
             {
                 "name": "VivaTech 2026",
+                "photo": "/events/vivatech-quantum-system-two.webp",
+                "photoAlt": "Close-up of the gold wiring and stacked metal plates inside the IBM Quantum System Two.",
                 "date": "June 2026",
                 "place": "Paris",
                 "role": "Attendee",
@@ -76,6 +78,8 @@
             },
             {
                 "name": "OpenAI DevDay",
+                "photo": "/events/openai-devday-codex.webp",
+                "photoAlt": "A Codex demo on the big screen in front of the DevDay audience.",
                 "date": "October 2026",
                 "place": "Paris",
                 "role": "Attendee",

@@ -69,6 +69,8 @@
         "events": [
             {
                 "name": "VivaTech 2026",
+                "photo": "/events/vivatech-quantum-system-two.webp",
+                "photoAlt": "Gros plan sur les câbles dorés et les étages métalliques de l’IBM Quantum System Two.",
                 "date": "juin 2026",
                 "place": "Paris",
                 "role": "Participant",
@@ -76,6 +78,8 @@
             },
             {
                 "name": "OpenAI DevDay",
+                "photo": "/events/openai-devday-codex.webp",
+                "photoAlt": "Une démonstration de Codex sur grand écran devant le public du DevDay.",
                 "date": "octobre 2026",
                 "place": "Paris",
                 "role": "Participant",
