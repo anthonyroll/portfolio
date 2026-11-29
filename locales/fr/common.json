@@ -45,12 +45,13 @@
         "workflowTitle": "Comment je travaille avec l’IA",
         "workflow": "J’utilise GitHub Copilot au travail et Codex sur mes projets personnels. Je pratique le développement guidé par les spécifications (SDD). Avant de coder, je précise le comportement attendu et les critères d’acceptation.",
         "workflowReview": "Je réutilise des skills pour les tâches récurrentes et j’écris des prompts ciblés pour donner à l’agent le contexte utile. Ça m’aide à économiser des tokens et à obtenir une réponse exploitable en moins d’échanges. Je relis le code et je vérifie qu’il répond à la spécification.",
-        "experienceTitle": "Expérience et formation",
+        "experienceTitle": "Mon parcours",
         "experience": [
             {
-                "title": "Ingénieur logiciel en alternance",
-                "organization": "SNCF Connect & Tech",
-                "period": "Sept. 2025 – aujourd’hui"
+                "title": "Stagiaire en développement back-end",
+                "organization": "Meelo",
+                "period": "Avr. – juin 2024",
+                "detail": "J’ai développé un microservice de notifications intégré à des services Spring Boot."
             },
             {
                 "title": "Cycle ingénieur en informatique",
@@ -58,10 +59,9 @@
                 "period": "Sept. 2025 – août 2028 (prévu)"
             },
             {
-                "title": "Stagiaire en développement back-end",
-                "organization": "Meelo",
-                "period": "Avr. – juin 2024",
-                "detail": "J’ai développé un microservice de notifications intégré à des services Spring Boot."
+                "title": "Ingénieur logiciel en alternance",
+                "organization": "SNCF Connect & Tech",
+                "period": "Sept. 2025 – aujourd’hui"
             }
         ],
         "skillsTitle": "Compétences techniques",
@@ -70,7 +70,25 @@
             "databases": "Bases de données",
             "devOps": "DevOps",
             "frontEnd": "Front-end"
-        }
+        },
+        "_todoApprenticeshipEnd": "TODO : confirmer la date de fin prévue de l’alternance SNCF avant de la publier.",
+        "eventsTitle": "Événements",
+        "events": [
+            {
+                "name": "VivaTech 2026",
+                "date": "juin 2026",
+                "place": "Paris",
+                "role": "Participant",
+                "text": "J'y ai suivi une session sur l'informatique quantique et les avancées de Pasqal. J'en retiens qu'après le boom de l'IA, un boom du quantique est possible. Sans effet direct sur mon travail, cela m'a remis en perspective."
+            },
+            {
+                "name": "OpenAI DevDay",
+                "date": "octobre 2026",
+                "place": "Paris",
+                "role": "Participant",
+                "text": "J'y ai suivi un talk sur l'utilisation des sous-agents et leurs possibilités : OpenAI y a partagé des skills et montré que des tâches complexes peuvent désormais s'appuyer sur des sous-agents. J'ai repris ces idées et je les ai personnalisées dans mon workflow agentique, au travail comme en projet perso."
+            }
+        ]
     },
     "projects": {
         "title": "Projets",

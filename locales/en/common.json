@@ -45,12 +45,13 @@
         "workflowTitle": "How I work with AI",
         "workflow": "I use GitHub Copilot at work and Codex on my personal projects. I follow spec-driven development (SDD), starting with the expected behavior and acceptance criteria before writing code.",
         "workflowReview": "I use reusable skills for recurring tasks and focused prompts to give the agent the context it needs. That helps me save tokens and get to a useful answer in fewer turns. I review the code and check it against the spec.",
-        "experienceTitle": "Experience and education",
+        "experienceTitle": "My timeline",
         "experience": [
             {
-                "title": "Apprentice software engineer",
-                "organization": "SNCF Connect & Tech",
-                "period": "Sep 2025 – present"
+                "title": "Back-end developer intern",
+                "organization": "Meelo",
+                "period": "Apr – Jun 2024",
+                "detail": "Built a notification microservice that integrates with Spring Boot services."
             },
             {
                 "title": "Computer science engineering program",
@@ -58,10 +59,9 @@
                 "period": "Sep 2025 – Aug 2028 (expected)"
             },
             {
-                "title": "Back-end developer intern",
-                "organization": "Meelo",
-                "period": "Apr – Jun 2024",
-                "detail": "Built a notification microservice that integrates with Spring Boot services."
+                "title": "Apprentice software engineer",
+                "organization": "SNCF Connect & Tech",
+                "period": "Sep 2025 – present"
             }
         ],
         "skillsTitle": "Technical skills",
@@ -70,7 +70,25 @@
             "databases": "Databases",
             "devOps": "DevOps",
             "frontEnd": "Front-End"
-        }
+        },
+        "_todoApprenticeshipEnd": "TODO: Confirm the planned end date of the SNCF apprenticeship before publishing it.",
+        "eventsTitle": "Events",
+        "events": [
+            {
+                "name": "VivaTech 2026",
+                "date": "June 2026",
+                "place": "Paris",
+                "role": "Attendee",
+                "text": "I attended a session on quantum computing and Pasqal's progress. My takeaway: after the AI boom, a quantum boom may follow. It has no direct effect on my work, but it put things in perspective."
+            },
+            {
+                "name": "OpenAI DevDay",
+                "date": "October 2026",
+                "place": "Paris",
+                "role": "Attendee",
+                "text": "I attended a talk on using subagents and what they make possible. OpenAI shared skills and showed that complex tasks can now rely on subagents. I adapted these ideas into my own agentic workflow, both at work and on personal projects."
+            }
+        ]
     },
     "projects": {
         "title": "Projects",
