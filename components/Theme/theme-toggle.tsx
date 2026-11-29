@@ -23,7 +23,7 @@ export function ModeToggle({ labels }: { labels: Dictionary["theme"] }) {
                     variant="outline"
                     size="icon"
                     aria-label={labels.toggle}
-                    className="relative size-9 rounded-lg shadow-none hover:bg-card hover:text-foreground [&>svg]:size-4"
+                    className="relative size-11 rounded-lg border-transparent shadow-none before:pointer-events-none before:absolute before:inset-1 before:rounded-md before:border before:border-input hover:bg-card hover:text-foreground [&>svg]:size-4"
                 >
                     <Sun
                         aria-hidden="true"

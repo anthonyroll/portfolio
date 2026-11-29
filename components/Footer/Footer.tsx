@@ -17,12 +17,12 @@ export default function Footer({ locale, labels, cvLabel }: FooterProps) {
             <div className="site-container flex flex-wrap items-center justify-between gap-x-6 gap-y-3 py-6 text-sm">
                 <nav aria-label={labels.links} className="flex flex-wrap items-center gap-x-4">
                     {links.map(({ name, url }) => (
-                        <a key={url} href={url} className="inline-flex min-h-9 items-center underline underline-offset-4 hover:text-accent">
+                        <a key={url} href={url} className="inline-flex min-h-11 min-w-11 items-center underline underline-offset-4 hover:text-accent">
                             {name}
                         </a>
                     ))}
                 </nav>
-                <LocaleSwitcher currentLocale={locale} label={labels.language} />
+                <LocaleSwitcher currentLocale={locale} label={labels.language} languageLabels={labels.languages} />
             </div>
         </footer>
     );

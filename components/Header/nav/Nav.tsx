@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
+import { m } from "motion/react";
 
 import { ModeToggle } from "@/components/Theme/theme-toggle";
 import { Button } from "@/components/ui/button";
@@ -26,22 +27,36 @@ export default function Nav({ locale, labels, theme }: NavProps) {
         { href: getLocalizedPathname(locale, "/contact"), label: labels.contact },
     ];
 
-    const navLinks = links.map(({ href, label }) => (
-        <Link
-            key={href}
-            href={href}
-            aria-current={pathname === href ? "page" : undefined}
-            className="inline-flex min-h-11 items-center text-sm font-medium text-muted-foreground underline-offset-4 transition-colors hover:text-foreground aria-[current=page]:text-foreground aria-[current=page]:underline"
-            onClick={() => setIsOpen(false)}
-        >
-            {label}
-        </Link>
-    ));
+    const navLinks = (surface: "desktop" | "mobile") => links.map(({ href, label }) => {
+        const isCurrent = pathname === href;
+
+        return (
+            <Link
+                key={href}
+                href={href}
+                lang={locale}
+                hrefLang={locale}
+                aria-current={isCurrent ? "page" : undefined}
+                className="relative isolate inline-flex min-h-11 min-w-11 items-center justify-center px-2 text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
+                onClick={() => setIsOpen(false)}
+            >
+                {isCurrent ? (
+                    <m.span
+                        layoutId={`nav-active-${surface}`}
+                        transition={{ duration: 0.17, ease: "easeOut" }}
+                        aria-hidden="true"
+                        className="absolute inset-x-1 bottom-1 z-0 h-0.5 rounded-full bg-accent"
+                    />
+                ) : null}
+                <span className="relative z-10">{label}</span>
+            </Link>
+        );
+    });
 
     return (
         <div className="flex items-center gap-2 md:gap-4">
             <nav aria-label={labels.primary} className="mr-2 hidden items-center gap-4 md:flex lg:mr-4 lg:gap-6">
-                {navLinks}
+                {navLinks("desktop")}
             </nav>
             <ModeToggle labels={theme} />
             <Sheet open={isOpen} onOpenChange={setIsOpen}>
@@ -64,7 +79,7 @@ export default function Nav({ locale, labels, theme }: NavProps) {
                         </SheetClose>
                     </div>
                     <nav aria-label={labels.primary} className="mt-4 flex flex-col items-start gap-2">
-                        {navLinks}
+                        {navLinks("mobile")}
                     </nav>
                 </SheetContent>
             </Sheet>

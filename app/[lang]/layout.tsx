@@ -5,6 +5,9 @@ import { notFound } from "next/navigation";
 import { Analytics } from "@vercel/analytics/next";
 import { ThemeProvider } from "next-themes";
 
+import MotionProvider from "@/components/Route/MotionProvider";
+import RouteFade from "@/components/Route/RouteFade";
+import ScrollProgress from "@/components/Route/Elevation";
 import Footer from "@/components/Footer/Footer";
 import Header from "@/components/Header/Header";
 import { getDictionary } from "@/lib/i18n/dictionaries";
@@ -148,11 +151,14 @@ export default async function RootLayout({ children, params }: LayoutProps) {
                         type="application/ld+json"
                         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
                     />
-                    <Header locale={lang} dictionary={dictionary} />
-                    <main id="main-content" tabIndex={-1} className="site-container flex-1">
-                        {children}
-                    </main>
-                    <Footer locale={lang} labels={dictionary.footer} cvLabel={dictionary.nav.resume} />
+                    <MotionProvider>
+                        <Header locale={lang} dictionary={dictionary} />
+                        <main id="main-content" tabIndex={-1} className="site-container flex-1">
+                            <RouteFade>{children}</RouteFade>
+                        </main>
+                        <Footer locale={lang} labels={dictionary.footer} cvLabel={dictionary.nav.resume} />
+                        <ScrollProgress />
+                    </MotionProvider>
                     <Analytics />
                 </ThemeProvider>
             </body>

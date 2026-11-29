@@ -6,22 +6,6 @@
     @apply mx-auto w-full max-w-275 px-4 md:px-8;
 }
 
-@utility hero-text-accent {
-    color: var(--accent);
-
-    @supports (background-clip: text) {
-        background-color: var(--accent);
-        background-image: linear-gradient(105deg in srgb, var(--accent), color-mix(in srgb, var(--accent) 25%, var(--foreground)));
-        background-clip: text;
-        color: transparent;
-    }
-
-    @media (forced-colors: active) {
-        background: none;
-        color: CanvasText;
-    }
-}
-
 @theme {
     --breakpoint-lg: 60rem;
     --breakpoint-xl: 75rem;
@@ -62,7 +46,7 @@
         --muted-foreground: #b4b4b4;
         --border: #383838;
         --input: #767676;
-        --accent: #9bb9f3;
+        --accent: #f2cd38;
         --on-accent: #101010;
         --destructive: #ffb4ad;
         --header-height: 3.5rem;
@@ -76,7 +60,7 @@
         --foreground: #191919;
         --muted-foreground: #565656;
         --border: #d6d6d6;
-        --accent: #2555a5;
+        --accent: #825900;
         --on-accent: #ffffff;
         --destructive: #a52e28;
         color-scheme: light;
@@ -90,6 +74,27 @@
 
     body {
         line-height: 1.625;
+        position: relative;
+        isolation: isolate;
+    }
+
+    body::before {
+        content: "";
+        position: absolute;
+        z-index: -1;
+        inset: 0;
+        pointer-events: none;
+        background: var(--foreground);
+        opacity: 0.035;
+        mask: url("/route-contours.svg") right top / min(75vw, 64rem) auto no-repeat;
+    }
+
+    body:has(.route-hero)::before {
+        opacity: 0.075;
+    }
+
+    :root.light body:has(.route-hero)::before {
+        opacity: 0.09;
     }
 
     ::selection {

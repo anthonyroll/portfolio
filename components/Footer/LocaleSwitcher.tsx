@@ -2,23 +2,29 @@
 
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
-import { useLayoutEffect, useRef } from "react";
+import { m } from "motion/react";
+import { useLayoutEffect, useRef, useState } from "react";
 
 import { localeCookieName, replaceLocaleInPathname, type Locale } from "@/lib/i18n/config";
-import { cn } from "@/lib/utils";
+import type { Dictionary } from "@/lib/i18n/dictionaries";
 
-const languages = [
-    { locale: "fr", label: "Français" },
-    { locale: "en", label: "English" },
-] as const;
+let pendingSwitch: { destination: string; hash: string; scrollTop: number } | undefined;
+const locales: Locale[] = ["fr", "en"];
 
-let pendingSwitch: { destination: string; hash: string; scrollTop: number; previousClip: string | null } | undefined;
-
-export default function LocaleSwitcher({ currentLocale, label }: { currentLocale: Locale; label: string }) {
+export default function LocaleSwitcher({
+    currentLocale,
+    label,
+    languageLabels,
+}: {
+    currentLocale: Locale;
+    label: string;
+    languageLabels: Dictionary["footer"]["languages"];
+}) {
     const pathname = usePathname();
+    const navigationTimer = useRef<number | undefined>(undefined);
     const router = useRouter();
     const activeLink = useRef<HTMLAnchorElement>(null);
-    const indicator = useRef<HTMLDivElement>(null);
+    const [selectedLocale, setSelectedLocale] = useState<Locale>(currentLocale);
 
     useLayoutEffect(() => {
         const navigation = pendingSwitch;
@@ -32,36 +38,16 @@ export default function LocaleSwitcher({ currentLocale, label }: { currentLocale
             activeLink.current?.focus({ preventScroll: true });
             window.scrollTo(0, navigation.scrollTop);
             activeLink.current?.scrollIntoView({ block: "nearest", inline: "nearest" });
-
-            const layer = indicator.current;
-            if (layer && navigation.previousClip && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-                // The locale layout remounts, so start from the previous segment's clip.
-                layer.animate(
-                    [{ clipPath: navigation.previousClip }, { clipPath: window.getComputedStyle(layer).clipPath }],
-                    { duration: 150, easing: "ease-out" },
-                );
-            }
         }
+        return () => window.clearTimeout(navigationTimer.current);
     }, [pathname]);
 
     return (
-        <nav aria-label={label} className="relative isolate grid w-fit grid-cols-2 rounded-lg border border-border text-sm font-medium">
-            <div
-                ref={indicator}
-                aria-hidden="true"
-                className={cn(
-                    "pointer-events-none absolute inset-0 z-10 grid grid-cols-2 bg-accent text-accent-foreground",
-                    currentLocale === "fr"
-                        ? "[clip-path:inset(0_50%_0_0_round_7px)]"
-                        : "[clip-path:inset(0_0_0_50%_round_7px)]",
-                )}
-            >
-                {languages.map(({ locale, label }) => (
-                    <span key={locale} className="flex items-center justify-center px-3">{label}</span>
-                ))}
-            </div>
-            {languages.map(({ locale, label }) => {
+        <nav aria-label={label} className="relative isolate grid min-h-11 w-fit grid-cols-2 rounded-lg text-sm font-medium before:absolute before:inset-y-1 before:inset-x-0 before:rounded-md before:border before:border-border before:content-['']">
+            {locales.map((locale) => {
+                const languageLabel = languageLabels[locale];
                 const href = replaceLocaleInPathname(pathname, locale);
+                const isSelected = locale === selectedLocale;
 
                 return (
                     <Link
@@ -73,8 +59,12 @@ export default function LocaleSwitcher({ currentLocale, label }: { currentLocale
                         ref={locale === currentLocale ? activeLink : undefined}
                         prefetch={false}
                         scroll={false}
-                        className="inline-flex h-9 scroll-my-2 items-center justify-center rounded-lg px-3 text-muted-foreground hover:text-foreground"
-                        onClick={() => {
+                        className="relative isolate inline-flex min-h-11 min-w-11 items-center justify-center px-3 text-muted-foreground hover:text-foreground"
+                        onClick={(event) => {
+                            if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+                            window.clearTimeout(navigationTimer.current);
+                            pendingSwitch = undefined;
+                            setSelectedLocale(locale);
                             const secure = window.location.protocol === "https:" ? "; Secure" : "";
                             document.cookie = `${localeCookieName}=${locale}; Path=/; Max-Age=31536000; SameSite=Lax${secure}`;
                         }}
@@ -87,13 +77,29 @@ export default function LocaleSwitcher({ currentLocale, label }: { currentLocale
                                     destination,
                                     hash,
                                     scrollTop: window.scrollY,
-                                    previousClip: indicator.current && window.getComputedStyle(indicator.current).clipPath,
                                 };
-                                router.push(destination, { scroll: false });
+                                const navigate = () => router.push(destination, { scroll: false });
+                                if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+                                    navigate();
+                                } else {
+                                    navigationTimer.current = window.setTimeout(navigate, 170);
+                                }
                             }
                         }}
                     >
-                        {label}
+                        {isSelected ? (
+                            <m.span
+                                layoutId="footer-language-active"
+                                transition={{ duration: 0.17, ease: "easeOut" }}
+                                aria-hidden="true"
+                                className="absolute inset-y-1 inset-x-0 z-0 rounded-lg bg-accent"
+                            />
+                        ) : null}
+                        <span className={selectedLocale !== currentLocale
+                            ? "relative z-10 rounded-sm bg-background text-foreground"
+                            : isSelected ? "relative z-10 text-accent-foreground" : "relative z-10"}>
+                            {languageLabel}
+                        </span>
                     </Link>
                 );
             })}

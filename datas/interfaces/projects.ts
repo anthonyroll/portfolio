@@ -1,4 +1,5 @@
 export default interface Project {
+    stage: number
     id: number
     title: string
     description: string

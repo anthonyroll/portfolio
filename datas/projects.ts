@@ -2,7 +2,7 @@ import type Project from "@/datas/interfaces/projects";
 import type { Locale } from "@/lib/i18n/config";
 import { getDictionary, type Dictionary } from "@/lib/i18n/dictionaries";
 
-interface ProjectRecord extends Omit<Project, "description"> {
+interface ProjectRecord extends Omit<Project, "description" | "stage"> {
     descriptionKey: keyof Dictionary["projects"]["descriptions"];
 }
 
@@ -60,8 +60,9 @@ const projects: ProjectRecord[] = [
 
 export default function getProjects(locale: Locale): Project[] {
     const { descriptions, encryptionTag } = getDictionary(locale).projects;
-    return projects.map(({ descriptionKey, ...project }) => ({
+    return projects.map(({ descriptionKey, ...project }, index) => ({
         ...project,
+        stage: index + 1,
         description: descriptions[descriptionKey],
         tags: project.tags.map((tag) => tag === "Encryption" ? encryptionTag : tag),
     }));

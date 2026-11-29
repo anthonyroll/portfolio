@@ -88,7 +88,8 @@
             "rythmopolis": "Rythmopolis is a music events project. Its website uses Angular and Tailwind CSS."
         },
         "encryptionTag": "Encryption",
-        "sourceLabel": "View the code for {project} on GitHub"
+        "sourceLabel": "View the code for {project} on GitHub",
+        "stage": "Stage {number}"
     },
     "contact": {
         "title": "Contact",
@@ -114,7 +115,11 @@
     },
     "footer": {
         "links": "Footer links",
-        "language": "Language"
+        "language": "Language",
+        "languages": {
+            "fr": "Français",
+            "en": "English"
+        }
     },
     "notFound": {
         "description": "There’s no page at this address.",
