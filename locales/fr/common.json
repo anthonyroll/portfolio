@@ -34,7 +34,11 @@
     "about": {
         "title": "À propos",
         "description": "J’étudie l’informatique et la cybersécurité à l’INSA Hauts-de-France. En alternance chez SNCF Connect & Tech, je développe côté back-end avec GitHub Copilot.",
-        "introduction": "J’aime coder, surtout côté back-end. Pendant mon temps libre, je développe mes propres outils avec des agents d’IA.",
+        "introduction": "Pendant mon temps libre, je développe mes propres outils avec des agents d’IA. J’aime aussi le cinéma et la musique.",
+        "letterboxdLabel": "Mon profil Letterboxd",
+        "spotifyLabel": "Mon profil Spotify",
+        "listeningTitle": "Mes dernières écoutes sur Spotify",
+        "listeningAlt": "Trois morceaux récemment écoutés et leurs interprètes",
         "workflowTitle": "Comment je travaille avec l’IA",
         "workflow": "J’utilise GitHub Copilot au travail et Codex sur mes projets personnels. Je pratique le développement guidé par les spécifications (SDD). Avant de coder, je précise le comportement attendu et les critères d’acceptation.",
         "workflowReview": "Quand une tâche revient souvent, j’en garde les consignes dans un skill. Dans le prompt, je précise ce qui change pour cette tâche. J’utilise moins de tokens et il me faut moins d’allers-retours. Je relis ensuite le code en reprenant les critères de la spécification.",

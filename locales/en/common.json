@@ -34,7 +34,11 @@
     "about": {
         "title": "About",
         "description": "I study computer science and cybersecurity at INSA Hauts-de-France. As an apprentice at SNCF Connect & Tech, I use GitHub Copilot for back-end development.",
-        "introduction": "I enjoy coding, especially back-end work. In my spare time, I build my own tools with AI agents.",
+        "introduction": "In my spare time, I build my own tools with AI agents. I also enjoy film and music.",
+        "letterboxdLabel": "My Letterboxd profile",
+        "spotifyLabel": "My Spotify profile",
+        "listeningTitle": "Recently played on Spotify",
+        "listeningAlt": "Three recently played tracks and their artists",
         "workflowTitle": "How I work with AI",
         "workflow": "I use GitHub Copilot at work and Codex on my personal projects. I follow spec-driven development (SDD), starting with the expected behavior and acceptance criteria before writing code.",
         "workflowReview": "When a task comes up often, I keep its instructions in a skill. In the prompt, I tell the agent what’s different this time. That saves tokens and cuts down on back-and-forth. I then review the code against the criteria in the spec.",
