@@ -1,7 +1,7 @@
 {
     "metadata": {
         "title": "Anthony Rolland | Ingénieur logiciel back-end en alternance",
-        "description": "Ingénieur logiciel en alternance chez SNCF Connect & Tech, je développe des API Spring Boot côté back-end. Je cherche un stage à l’étranger à partir de mai 2027.",
+        "description": "Ingénieur logiciel en alternance chez SNCF Connect & Tech, je développe des API Spring Boot côté back-end. Je cherche un stage de 12 semaines à l’étranger en ingénierie logicielle ou en recherche appliquée en IA, du 26 avril au 16 juillet 2027.",
         "siteName": "Portfolio d’Anthony Rolland",
         "ogImageAlt": "Aperçu du site d’Anthony Rolland",
         "jobTitle": "Ingénieur logiciel back-end en alternance",
@@ -28,7 +28,7 @@
     "home": {
         "headline": "Ingénieur logiciel en alternance",
         "agenticDevelopment": "Chaque jour, je code avec des agents. Je pars d’une spécification, puis je leur donne le contexte avec des skills et des prompts ciblés.",
-        "internshipCallout": "Je cherche un stage en ingénierie logicielle à l’étranger à partir de mai 2027.",
+        "internshipCallout": "Je cherche un stage de 12 semaines à l’étranger en ingénierie logicielle ou en recherche appliquée en IA, du 26 avril au 16 juillet 2027.",
         "portraitAlt": "Portrait d’Anthony Rolland"
     },
     "about": {

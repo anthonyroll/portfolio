@@ -1,7 +1,7 @@
 {
     "metadata": {
         "title": "Anthony Rolland | Apprentice back-end software engineer",
-        "description": "I’m an apprentice back-end software engineer at SNCF Connect & Tech, where I build Spring Boot APIs. I’m looking for a software engineering internship abroad from May 2027.",
+        "description": "I’m an apprentice back-end software engineer at SNCF Connect & Tech, where I build Spring Boot APIs. I’m looking for a 12-week internship abroad in software engineering or applied AI research, from 26 April to 16 July 2027.",
         "siteName": "Anthony Rolland Portfolio",
         "ogImageAlt": "Preview of Anthony Rolland’s website",
         "jobTitle": "Apprentice back-end software engineer",
@@ -28,7 +28,7 @@
     "home": {
         "headline": "Apprentice software engineer",
         "agenticDevelopment": "I code with agents every day. I start with a spec, then give them the context they need through skills and focused prompts.",
-        "internshipCallout": "I’m looking for a software engineering internship abroad starting in May 2027.",
+        "internshipCallout": "I’m looking for a 12-week internship abroad in software engineering or applied AI research, from 26 April to 16 July 2027.",
         "portraitAlt": "Portrait of Anthony Rolland"
     },
     "about": {
