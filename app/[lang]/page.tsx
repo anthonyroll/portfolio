@@ -55,6 +55,7 @@ export default async function Page({ params }: PageProps) {
                             </Press>
                             <Press>
                                 <Button asChild variant="outline" className="h-11 shadow-none hover:bg-card hover:text-foreground">
+                                    {/* oxlint-disable-next-line nextjs/no-html-link-for-pages -- This links to a public PDF, not a page route. */}
                                     <a href="/cv.pdf">{nav.resume}</a>
                                 </Button>
                             </Press>

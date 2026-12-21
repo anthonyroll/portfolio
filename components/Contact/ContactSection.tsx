@@ -10,7 +10,7 @@ export default function ContactSection({ locale }: { locale: Locale }) {
     return (
         <section id="contact" tabIndex={-1} aria-labelledby="contact-title" className="border-t border-border py-10 md:py-16">
             <Reveal><h2 id="contact-title" className="mb-5 text-3xl font-bold tracking-tight md:mb-8 md:text-4xl">{contact.title}</h2></Reveal>
-            <ul className="flex flex-wrap gap-x-6 gap-y-1" role="list">
+            <ul className="flex flex-wrap gap-x-6 gap-y-1">
                 {getLinks().map(({ name, url }) => (
                     <li key={url} className="first:max-sm:w-full">
                         <a

@@ -17,7 +17,7 @@ export default function SkillsGrid({ locale, title }: SkillsGridProps) {
                     <div key={category.name} className="grid gap-1 py-4 sm:grid-cols-[10rem_1fr] sm:gap-4">
                         <dt className="font-semibold">{category.name}</dt>
                         <dd>
-                            <ul className="flex flex-wrap gap-x-4 gap-y-1 text-muted-foreground" role="list">
+                            <ul className="flex flex-wrap gap-x-4 gap-y-1 text-muted-foreground">
                                 {category.skills.map((skill) => <li key={skill}>{skill}</li>)}
                             </ul>
                         </dd>

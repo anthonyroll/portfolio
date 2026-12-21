@@ -35,7 +35,7 @@ export default function AboutSection({ locale }: { locale: Locale }) {
                 <h3 id="events" className="mb-4 text-2xl font-semibold tracking-tight md:text-[1.75rem]">
                     {about.eventsTitle}
                 </h3>
-                <ul role="list" className="grid gap-4 md:grid-cols-2">
+                <ul className="grid gap-4 md:grid-cols-2">
                     {about.events.map((event, index) => (
                         <li key={event.name}>
                             <Reveal index={index} className="h-full">
@@ -67,7 +67,7 @@ export default function AboutSection({ locale }: { locale: Locale }) {
             <section aria-labelledby="beyond-tech" className="mt-8 md:mt-12">
                 <h3 id="beyond-tech" className="text-lg font-semibold">{about.beyondTechTitle}</h3>
                 <p className="mt-2 max-w-[60ch] text-muted-foreground">{about.beyondTechDescription}</p>
-                <ul role="list" className="flex flex-wrap gap-x-5">
+                <ul className="flex flex-wrap gap-x-5">
                     {interestLinks.map(({ name, url }) => (
                         <li key={url}>
                             <a href={url} className="inline-flex min-h-11 items-center font-medium text-accent underline underline-offset-4 hover:no-underline">

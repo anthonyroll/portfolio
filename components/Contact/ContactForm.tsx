@@ -133,13 +133,12 @@ export default function ContactForm({ dictionary }: { dictionary: ContactDiction
                     </Button>
                 </Press>
             </form>
-            <p
-                role="status"
+            <output
                 aria-atomic="true"
-                className={cn("mt-3 min-h-6 text-sm", feedback === "error" ? "text-destructive" : "text-muted-foreground")}
+                className={cn("mt-3 block min-h-6 text-sm", feedback === "error" ? "text-destructive" : "text-muted-foreground")}
             >
                 {isSubmitting ? dictionary.loading : feedback && dictionary[feedback]}
-            </p>
+            </output>
         </Form>
     );
 }

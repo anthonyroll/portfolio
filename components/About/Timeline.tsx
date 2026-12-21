@@ -16,7 +16,7 @@ export default function Timeline({ about }: { about: Dictionary["about"] }) {
         })),
     ];
     return (
-        <ol role="list" className="mt-4 lg:grid lg:grid-cols-5">
+        <ol className="mt-4 lg:grid lg:grid-cols-5">
             {stops.map((stop, i) => {
                 const height = 68 - i * 12;
                 const offset = 5 + i * 4;
