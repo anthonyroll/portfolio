@@ -17,6 +17,14 @@ const projects: ProjectRecord[] = [
         githubUrl: "https://github.com/anthonyroll/rag-spring",
     },
     {
+        id: 7,
+        title: "AgentReplay",
+        descriptionKey: "agentReplay",
+        image: "/projects/7/agent-replay.svg",
+        tags: ["Rust", "gpui-kit", "SQLite"],
+        githubUrl: "https://github.com/anthonyroll/agent-replay",
+    },
+    {
         id: 1,
         title: "API PicIt",
         descriptionKey: "picitApi",
@@ -24,46 +32,13 @@ const projects: ProjectRecord[] = [
         tags: ["Java", "Spring Boot", "MongoDB", "Neo4j", "Docker"],
         githubUrl: "https://github.com/anthonyroll/picit-api",
     },
-    {
-        id: 2,
-        title: "PicIt Front",
-        descriptionKey: "picitFront",
-        image: "/projects/2/picit_front.png",
-        tags: ["TypeScript", "Next.js", "Tailwind CSS"],
-        githubUrl: "https://github.com/anthonyroll/picit-front",
-    },
-    {
-        id: 3,
-        title: "FCrypt",
-        descriptionKey: "fcrypt",
-        image: "/projects/3/art_project_2.png",
-        tags: ["Spring Shell", "Java", "Encryption", "Docker"],
-        githubUrl: "https://github.com/anthonyroll/Fcrpyt",
-    },
-    {
-        id: 4,
-        title: "ClearLinks",
-        descriptionKey: "clearLinks",
-        image: "/projects/4/clear_links.png",
-        tags: ["TypeScript", "Solidity", "Ethereum", "Hardhat"],
-        githubUrl: "https://github.com/anthonyroll/ClearLinks-Contracts",
-    },
-    {
-        id: 5,
-        title: "Rythmopolis",
-        descriptionKey: "rythmopolis",
-        image: "/projects/5/rythmopolis.png",
-        tags: ["TypeScript", "Angular", "Tailwind CSS"],
-        githubUrl: "https://github.com/anthonyroll/Site-Rythmopolis",
-    },
 ];
 
 export default function getProjects(locale: Locale): Project[] {
-    const { descriptions, encryptionTag } = getDictionary(locale).projects;
+    const { descriptions } = getDictionary(locale).projects;
     return projects.map(({ descriptionKey, ...project }, index) => ({
         ...project,
         stage: index + 1,
         description: descriptions[descriptionKey],
-        tags: project.tags.map((tag) => tag === "Encryption" ? encryptionTag : tag),
     }));
 }

@@ -92,19 +92,15 @@
     "projects": {
         "title": "Projets",
         "cta": "GitHub",
-        "description": "Six de mes projets, dont des API Java et Spring Boot, un outil de chiffrement de fichiers et des sites web.",
+        "description": "Deux API Spring Boot et une application de bureau pour comparer les sessions d’agents de développement.",
         "statuses": {
             "inProgress": "En cours"
         },
         "descriptions": {
             "rag": "Cette API REST Spring Boot retrouve les passages utiles dans PostgreSQL avec pgvector. Un modèle Ollama s’en sert pour répondre aux questions sur les documents, en local.",
-            "picitApi": "PicIt est un réseau social. Son API REST est écrite en Java avec Spring Boot et utilise MongoDB et Neo4j.",
-            "picitFront": "L’interface web du réseau social PicIt utilise Next.js et TypeScript. La mise en forme se fait avec Tailwind CSS.",
-            "fcrypt": "FCrypt chiffre des fichiers texte, image, audio ou vidéo depuis le terminal. L’outil est écrit en Java avec Spring Shell.",
-            "clearLinks": "Ces contrats intelligents permettent de voter, de faire des dons et de soutenir des créateurs. Ils tournent sur Sepolia, un réseau de test d’Ethereum.",
-            "rythmopolis": "Rythmopolis est un site consacré aux événements musicaux, développé avec Angular et Tailwind CSS."
+            "agentReplay": "AgentReplay compare en local les sessions de Codex, Copilot CLI et Claude Code. On peut suivre les appels d’outils et la consommation de tokens de chaque session.",
+            "picitApi": "PicIt est un réseau social. Son API REST est écrite en Java avec Spring Boot et utilise MongoDB et Neo4j."
         },
-        "encryptionTag": "Chiffrement",
         "sourceLabel": "Voir le code de {project} sur GitHub",
         "stage": "Étape {number}"
     },

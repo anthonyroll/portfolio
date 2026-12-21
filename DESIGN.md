@@ -211,7 +211,7 @@ Use the section-title roles for section headings. Project cards use their own sm
 - Center the shared header, main and footer on a shell capped at 1100px. Use 16px gutters below 768px and 32px from 768px. Keep prose within 60ch and forms within 68ch.
 - Use the 4px grid for spacing. The repeated steps are 4, 8, 12, 16, 24, 32, 48 and 64px. Project cards use a 16px gap with one column below 640px, two from 640px and three from 960px.
 - The header stays at the top. It is 56px below 768px and 64px from 768px. Anchor navigation uses the header height plus 16px of clearance.
-- Each language has one scrolling page with a hero, the six projects, About and Contact. The contact name and email fields share a row from 640px. About uses a vertical chronology below 960px. On wider screens, five stops share a rising profile. Flags mark the two events.
+- Each language has one scrolling page with a hero, the three projects, About and Contact. The contact name and email fields share a row from 640px. About uses a vertical chronology below 960px. On wider screens, five stops share a rising profile. Flags mark the two events.
 
 ## Elevation & Depth
 

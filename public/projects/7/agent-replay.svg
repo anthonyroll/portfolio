@@ -1,0 +1,18 @@
+<svg width="1200" height="675" viewBox="0 0 1200 675" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1200" height="675" fill="#101010"/>
+    <g stroke="#F2CD38" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M732 338a160 160 0 1 0 47-113l-22 22m0-60v60h60"/>
+        <path d="M1004 338a112 112 0 1 0-33 79"/>
+        <path d="M858 278l104 60-104 60Z"/>
+    </g>
+    <g fill="#F2CD38">
+        <circle cx="732" cy="338" r="7"/>
+        <circle cx="892" cy="498" r="7"/>
+        <circle cx="1052" cy="338" r="7"/>
+        <circle cx="892" cy="178" r="7"/>
+        <circle cx="1004" cy="338" r="7"/>
+        <circle cx="971" cy="417" r="7"/>
+    </g>
+    <text x="96" y="335" fill="#F2F2F2" font-family="system-ui, sans-serif" font-size="90" font-weight="700">AgentReplay</text>
+    <text x="101" y="396" fill="#B4B4B4" font-family="monospace" font-size="29">Rust / gpui-kit / SQLite</text>
+</svg>

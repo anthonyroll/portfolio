@@ -92,19 +92,15 @@
     "projects": {
         "title": "Projects",
         "cta": "GitHub",
-        "description": "Six of my projects, including Java and Spring Boot APIs, a file encryption tool, and websites.",
+        "description": "Two Spring Boot APIs and a desktop app for comparing coding agent sessions.",
         "statuses": {
             "inProgress": "In progress"
         },
         "descriptions": {
             "rag": "This Spring Boot REST API finds relevant passages in PostgreSQL with pgvector. A local Ollama model uses them to answer questions about the documents.",
-            "picitApi": "PicIt is a social network. Its REST API uses Java, Spring Boot, MongoDB, and Neo4j.",
-            "picitFront": "The PicIt social network’s web interface runs on Next.js. It uses TypeScript and Tailwind CSS.",
-            "fcrypt": "FCrypt encrypts text, image, audio, or video files from the command line. It’s written in Java with Spring Shell.",
-            "clearLinks": "These smart contracts handle donations, voting, and creator support on Sepolia, an Ethereum testnet.",
-            "rythmopolis": "Rythmopolis is a website about music events, built with Angular and Tailwind CSS."
+            "agentReplay": "AgentReplay lets you compare Codex, Copilot CLI, and Claude Code sessions locally. You can track tool calls and token usage for each session.",
+            "picitApi": "PicIt is a social network. Its REST API uses Java, Spring Boot, MongoDB, and Neo4j."
         },
-        "encryptionTag": "Encryption",
         "sourceLabel": "View the code for {project} on GitHub",
         "stage": "Stage {number}"
     },
